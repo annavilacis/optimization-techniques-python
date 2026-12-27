@@ -1,6 +1,6 @@
 # Optimization Techniques with Python
 
-University laboratory projects from the Optimization Techniques course in Telecommunications Engineering at Universitat Pompeu Fabra (UPF).
+Laboratory projects from the Optimization Techniques course.
 
 The notebooks explore numerical and convex optimization, linear algebra, image processing, resource allocation, and machine learning through mathematical derivations, Python implementations, visualizations, and experiments.
 
@@ -38,8 +38,6 @@ Each notebook includes original saved outputs and visualizations. All six can be
 
 Labs 1–3 reference the course's auxiliary repository, [OptTechCourse_Aux](https://github.com/Muchay/OptTechCourse_Aux), for sample data and images. These assets are not copied into this archive. The notebooks use their original Google Colab and Drive paths, which may need to be set up or adapted in a working copy to rerun them. Lab 6 retrieves MNIST from OpenML and requires network access for the initial download. Interactive Plotly visualizations may require a local notebook environment to view fully.
 
-The notebooks have not been rerun or comprehensively validated for this portfolio.
-
 ## Academic context
 
-These are collaborative university coursework notebooks developed using course-provided instructions and starter code. The original notebook content, formatting, metadata, graphs and saved outputs have been preserved unchanged. Third-party assets and course materials remain subject to their own permissions.
+These are collaborative university coursework notebooks developed using course-provided instructions.
